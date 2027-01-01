@@ -530,4 +530,8 @@ const menuFinal=menu;menu=function(){menuFinal();$('go').style.display=sel.m==='
 const finishBeforeOnline=finish;finish=function(win){if(online){run=false;$('end').className='';$('res').textContent=win?'KAMU MENANG!':'KAMU KALAH!';$('next').className='hide';return}finishBeforeOnline(win)};
 menu();
 </script>
+ <script src="/socket.io/socket.io.js"></script>
+<script>
+const socket = io();
+</script>
 </body></html>
